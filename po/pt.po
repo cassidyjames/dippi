@@ -24,9 +24,8 @@ msgid "Dippi"
 msgstr "Dippi"
 
 #: data/metainfo.appdata.xml.in:5 data/launcher.desktop.in:4
-#, fuzzy
 msgid "Calculate display info like DPI"
-msgstr "Calcule informação do monitor como o DPI e a relação de aspeto"
+msgstr "Calcule informações do monitor, como o DPI"
 
 #: data/metainfo.appdata.xml.in:10 data/metainfo.appdata.xml.in:12
 msgid "Cassidy James Blaede"
@@ -45,9 +44,8 @@ msgstr ""
 "considerado HiDPI."
 
 #: data/metainfo.appdata.xml.in:16
-#, fuzzy
 msgid "Lots of handy features:"
-msgstr "Funcionalidades úteis:"
+msgstr "Muitas funcionalidades úteis:"
 
 #: data/metainfo.appdata.xml.in:18
 msgid "Find out if a display is a good choice based on its size and resolution"
@@ -75,12 +73,11 @@ msgstr "Estupidamente simples: tudo numa pequena e engraçada janela"
 msgid ""
 "Based my expertise and experience shipping HiDPI hardware and software at "
 "System76 and elementary."
-msgstr ""
+msgstr "Baseado no meu conhecimento e experiência a lançar hardware e software HiDPI na System76 e na elementary."
 
 #: data/metainfo.appdata.xml.in:25
-#, fuzzy
 msgid "Tells you if a display’s density is:"
-msgstr "Diz-lhe se a densidade do monitor é:"
+msgstr "Diz-lhe se a densidade de um monitor é:"
 
 #: data/metainfo.appdata.xml.in:27
 msgid "Very Low DPI,"
@@ -111,284 +108,265 @@ msgid "Too High DPI"
 msgstr "DPI Demasiado Alto"
 
 #: data/metainfo.appdata.xml.in:35
-#, fuzzy
 msgid "Special thanks to Micah Ilbery for the shiny icons."
-msgstr "Micah Ilbery pelos ícones brilhantes"
+msgstr "Um agradecimento especial a Micah Ilbery pelos ícones brilhantes."
 
 #: data/metainfo.appdata.xml.in:59 data/metainfo.appdata.xml.in:75
 msgid ""
 "Result for a 16-inch laptop display at 3840×2160, showing it is ideal for "
 "HiDPI"
-msgstr ""
+msgstr "Resultado para o ecrã de um portátil de 16 polegadas a 3840×2160, que mostra que é ideal para HiDPI"
 
 #: data/metainfo.appdata.xml.in:63 data/metainfo.appdata.xml.in:79
 msgid ""
 "Result for a 13-inch laptop display at 1920×1080, showing it is potentially "
 "problematic"
-msgstr ""
+msgstr "Resultado para o ecrã de um portátil de 13 polegadas a 1920×1080, que mostra que pode ser problemático"
 
 #: data/metainfo.appdata.xml.in:67 data/metainfo.appdata.xml.in:83
 msgid ""
 "Result for a 27-inch desktop display at 2560×1440, showing it is ideal for "
 "loDPI"
-msgstr ""
+msgstr "Resultado para um monitor de secretária de 27 polegadas a 2560×1440, que mostra que é ideal para loDPI"
 
 #: data/metainfo.appdata.xml.in:71 data/metainfo.appdata.xml.in:87
 msgid "Default state of the app, inviting you to enter a display's details"
-msgstr ""
+msgstr "Estado inicial da aplicação, que convida a introduzir os detalhes de um monitor"
 
 #: data/metainfo.appdata.xml.in:94
-#, fuzzy
 msgid "Updated translations"
 msgstr "Traduções atualizadas"
 
 #: data/metainfo.appdata.xml.in:96 data/metainfo.appdata.xml.in:108
-#, fuzzy
 msgid "Updated Croatian translations thanks to Milo Ivir"
-msgstr "Tradução Lituana graças a welaq"
+msgstr "Traduções em croata atualizadas graças a Milo Ivir"
 
 #: data/metainfo.appdata.xml.in:97 data/metainfo.appdata.xml.in:137
 #: data/metainfo.appdata.xml.in:156
-#, fuzzy
 msgid "Updated Italian translations thanks to Albano Battistella"
-msgstr "Tradução Lituana graças a welaq"
+msgstr "Traduções em italiano atualizadas graças a Albano Battistella"
 
 #: data/metainfo.appdata.xml.in:103
-#, fuzzy
 msgid "GNOME 51 and translations"
-msgstr "Traduções atualizadas"
+msgstr "GNOME 51 e traduções"
 
 #: data/metainfo.appdata.xml.in:105
 msgid "Updated with the latest GNOME 51 platform"
-msgstr ""
+msgstr "Atualizado com a plataforma GNOME 51 mais recente"
 
 #: data/metainfo.appdata.xml.in:106
-#, fuzzy
 msgid "Georgian translations thanks to Ekaterine Papava"
-msgstr "Tradução Lituana graças a welaq"
+msgstr "Traduções em georgiano graças a Ekaterine Papava"
 
 #: data/metainfo.appdata.xml.in:107
-#, fuzzy
 msgid "Updated Spanish translations thanks to Félix Fischer"
-msgstr "Tradução Espanhola atualizada graças a Adolfo Jayme-Barrientos"
+msgstr "Traduções em espanhol atualizadas graças a Félix Fischer"
 
 #: data/metainfo.appdata.xml.in:109
 msgid ""
 "Fixed an issue with translations not showing up for launcher and Flathub"
-msgstr ""
+msgstr "Corrigido um problema em que as traduções não apareciam no lançador e no Flathub"
 
 #: data/metainfo.appdata.xml.in:110
 msgid "Fixed the app itself not showing translations"
-msgstr ""
+msgstr "Corrigido um problema em que a própria aplicação não mostrava as traduções"
 
 #: data/metainfo.appdata.xml.in:111
 msgid "Long results no longer get cut off at smaller window sizes"
-msgstr ""
+msgstr "Os resultados longos já não ficam cortados em janelas mais pequenas"
 
 #: data/metainfo.appdata.xml.in:117
 msgid "Hello Adwaita (finally)!"
-msgstr ""
+msgstr "Olá, Adwaita (finalmente)!"
 
 #: data/metainfo.appdata.xml.in:119
 msgid "Redesigned with a modern GNOME-style split view and inputs"
-msgstr ""
+msgstr "Redesenhado com uma vista dividida e campos modernos ao estilo do GNOME"
 
 #: data/metainfo.appdata.xml.in:120
 msgid "Adapts to smaller and larger window sizes—including on phones"
-msgstr ""
+msgstr "Adapta-se a janelas mais pequenas e maiores, incluindo em telemóveis"
 
 #: data/metainfo.appdata.xml.in:121
-#, fuzzy
 msgid "Croatian translations thanks to Milo Ivir"
-msgstr "Tradução Lituana graças a welaq"
+msgstr "Traduções em croata graças a Milo Ivir"
 
 #: data/metainfo.appdata.xml.in:127
-#, fuzzy
 msgid "Under the hood changes (migrated app ID)"
-msgstr "Alterações de código:"
+msgstr "Alterações internas (ID da aplicação migrado)"
 
 #: data/metainfo.appdata.xml.in:132
 msgid "GNOME 49 “Brescia”"
-msgstr ""
+msgstr "GNOME 49 “Brescia”"
 
 #: data/metainfo.appdata.xml.in:134
 msgid "Better handle several common resolutions/aspect ratios"
-msgstr ""
+msgstr "Melhor tratamento de várias resoluções/proporções comuns"
 
 #: data/metainfo.appdata.xml.in:135
 msgid "Respect desktop accent color instead of always using purple"
-msgstr ""
+msgstr "Respeita a cor de destaque do ambiente de trabalho em vez de usar sempre roxo"
 
 #: data/metainfo.appdata.xml.in:136
 msgid "Updated with the latest GNOME 49 platform and Adwaita 1.8"
-msgstr ""
+msgstr "Atualizado com a plataforma GNOME 49 mais recente e a Adwaita 1.8"
 
 #: data/metainfo.appdata.xml.in:147
 msgid "Lighten up!"
-msgstr ""
+msgstr "Mais leveza!"
 
 #: data/metainfo.appdata.xml.in:149
 msgid "Lighter icon color for a fresh aesthetic and better contrast"
-msgstr ""
+msgstr "Cor do ícone mais clara, para um visual mais fresco e melhor contraste"
 
 #: data/metainfo.appdata.xml.in:150
 msgid "Improved app store listing with a shorter summary and new brand colors"
-msgstr ""
+msgstr "Página na loja de aplicações melhorada, com um resumo mais curto e novas cores da marca"
 
 #: data/metainfo.appdata.xml.in:151
 msgid "Updated for GNOME 46"
-msgstr ""
+msgstr "Atualizado para o GNOME 46"
 
 #: data/metainfo.appdata.xml.in:153 data/metainfo.appdata.xml.in:267
-#, fuzzy
 msgid "Updated translations:"
-msgstr "Traduções atualizadas"
+msgstr "Traduções atualizadas:"
 
 #: data/metainfo.appdata.xml.in:155
-#, fuzzy
 msgid "Updated French translations thanks to Irénée Thirion"
-msgstr "Tradução Espanhola atualizada graças a Adolfo Jayme-Barrientos"
+msgstr "Traduções em francês atualizadas graças a Irénée Thirion"
 
 #: data/metainfo.appdata.xml.in:157
 msgid "Updated Australian English thanks to Ben Beasley"
-msgstr ""
+msgstr "Inglês australiano atualizado graças a Ben Beasley"
 
 #: data/metainfo.appdata.xml.in:158
 msgid "Updated British English thanks to Ben Beasley"
-msgstr ""
+msgstr "Inglês britânico atualizado graças a Ben Beasley"
 
 #: data/metainfo.appdata.xml.in:168
 msgid "GNOME 45 and crash fix"
-msgstr ""
+msgstr "GNOME 45 e correção de uma falha"
 
 #: data/metainfo.appdata.xml.in:177
 msgid "Translations and GNOME 44"
-msgstr ""
+msgstr "Traduções e GNOME 44"
 
 #: data/metainfo.appdata.xml.in:182
 msgid "Hotfix: fix About window when closing and re-opening it"
-msgstr ""
+msgstr "Correção urgente: janela Acerca ao fechar e voltar a abrir"
 
 #: data/metainfo.appdata.xml.in:187
 msgid "Even GNOMEier"
-msgstr ""
+msgstr "Ainda mais GNOME"
 
 #: data/metainfo.appdata.xml.in:189
 msgid "Added “About” window"
-msgstr ""
+msgstr "Adicionada a janela “Acerca”"
 
 #: data/metainfo.appdata.xml.in:190
 msgid "Improved text legibility"
-msgstr ""
+msgstr "Legibilidade do texto melhorada"
 
 #: data/metainfo.appdata.xml.in:191
 msgid "Updated runtime to GNOME 43"
-msgstr ""
+msgstr "Runtime atualizado para o GNOME 43"
 
 #: data/metainfo.appdata.xml.in:193
-#, fuzzy
 msgid "New and updated translations:"
-msgstr "Traduções atualizadas"
+msgstr "Traduções novas e atualizadas:"
 
 #: data/metainfo.appdata.xml.in:195
-#, fuzzy
 msgid "French translations thanks to Irénée Thirion"
-msgstr "Tradução Lituana graças a welaq"
+msgstr "Traduções em francês graças a Irénée Thirion"
 
 #: data/metainfo.appdata.xml.in:196
-#, fuzzy
 msgid "Italian translations thanks to Albano Battistella"
-msgstr "Tradução Lituana graças a welaq"
+msgstr "Traduções em italiano graças a Albano Battistella"
 
 #: data/metainfo.appdata.xml.in:197
-#, fuzzy
 msgid "Russian translations thanks to @ViktorOn"
-msgstr "Tradução Lituana graças a welaq"
+msgstr "Traduções em russo graças a @ViktorOn"
 
 #: data/metainfo.appdata.xml.in:198
 msgid ""
 "Improvements to developer tools to make translations easier to keep up to "
 "date"
-msgstr ""
+msgstr "Melhorias nas ferramentas de desenvolvimento para facilitar manter as traduções atualizadas"
 
 #: data/metainfo.appdata.xml.in:204
-#, fuzzy
 msgid "Complete reworking"
-msgstr "Alcances de DPI completamente retrabalhados"
+msgstr "Totalmente reformulado"
 
 #: data/metainfo.appdata.xml.in:206
 msgid "elementary → GNOME styling"
-msgstr ""
+msgstr "Estilo elementary → GNOME"
 
 #: data/metainfo.appdata.xml.in:207
-#, fuzzy
 msgid "Refreshed icons thanks again to Micah Ilbery"
-msgstr "Ícones atualizados graças a Micah Ilbery"
+msgstr "Ícones renovados, novamente graças a Micah Ilbery"
 
 #: data/metainfo.appdata.xml.in:208
 msgid ""
 "Technical upgrade to the latest GNOME platform including GTK4 and LibAdwaita"
-msgstr ""
+msgstr "Atualização técnica para a plataforma GNOME mais recente, incluindo GTK4 e LibAdwaita"
 
 #: data/metainfo.appdata.xml.in:214 data/metainfo.appdata.xml.in:222
-#, fuzzy
 msgid "Under-the-hood improvements:"
-msgstr "Correções de código"
+msgstr "Melhorias internas:"
 
 #: data/metainfo.appdata.xml.in:216 data/metainfo.appdata.xml.in:225
-#, fuzzy
 msgid "Update Stripe key"
-msgstr "Link de tradução atualizado"
+msgstr "Chave do Stripe atualizada"
 
 #: data/metainfo.appdata.xml.in:224
 msgid "Stricter sandboxing"
-msgstr ""
+msgstr "Isolamento mais rigoroso"
 
 #: data/metainfo.appdata.xml.in:231
 msgid "Add \"calculator\" category to launcher"
-msgstr ""
+msgstr "Adicionada a categoria \"calculadora\" ao lançador"
 
 #: data/metainfo.appdata.xml.in:236
 msgid "Under-the-hood packaging updates for elementary OS 6"
-msgstr ""
+msgstr "Atualizações internas do empacotamento para o elementary OS 6"
 
 #: data/metainfo.appdata.xml.in:241
 msgid ""
 "The Adventure of Link: you can now share Dippi results as a link so anyone "
 "can see all the details and make their own calculations. Plus:"
-msgstr ""
+msgstr "A Aventura do Link: agora pode partilhar os resultados do Dippi através de uma ligação, para que qualquer pessoa veja todos os detalhes e faça os seus próprios cálculos. E ainda:"
 
 #: data/metainfo.appdata.xml.in:243
 msgid "More details on launch"
-msgstr ""
+msgstr "Mais detalhes ao iniciar"
 
 #: data/metainfo.appdata.xml.in:244
 msgid "Bolded sections of descriptions for easier skimmability"
-msgstr ""
+msgstr "Partes das descrições em negrito para uma leitura rápida mais fácil"
 
 #: data/metainfo.appdata.xml.in:245
 msgid "Fix window resizing for different results"
-msgstr ""
+msgstr "Corrigido o redimensionamento da janela para diferentes resultados"
 
 #: data/metainfo.appdata.xml.in:246
 msgid "Animate between results"
-msgstr ""
+msgstr "Animação entre resultados"
 
 #: data/metainfo.appdata.xml.in:252
 msgid "Port to elementary OS 6"
-msgstr ""
+msgstr "Adaptado ao elementary OS 6"
 
 #: data/metainfo.appdata.xml.in:254
 msgid "Follow the dark style preference"
-msgstr ""
+msgstr "Segue a preferência de estilo escuro"
 
 #: data/metainfo.appdata.xml.in:255
 msgid "Drag window from anywhere"
-msgstr ""
+msgstr "Arrastar a janela a partir de qualquer ponto"
 
 #: data/metainfo.appdata.xml.in:256
 msgid "Refreshed typography and design"
-msgstr ""
+msgstr "Tipografia e design renovados"
 
 #: data/metainfo.appdata.xml.in:262
 msgid "Code style and organization fixes"
@@ -446,9 +424,8 @@ msgid "Fixed deprecation"
 msgstr "Depreciação corrigida"
 
 #: data/metainfo.appdata.xml.in:314
-#, fuzzy
 msgid "Translation & Tweaks"
-msgstr "Ajustes de tradução &amp;"
+msgstr "Traduções e ajustes"
 
 #: data/metainfo.appdata.xml.in:316
 msgid "French translations"
@@ -628,9 +605,8 @@ msgid "Significant code cleanup"
 msgstr "Limpeza significativa do código"
 
 #: data/metainfo.appdata.xml.in:444
-#, fuzzy
 msgid "Initial release"
-msgstr "Lançamento inicial para o Centro de Aplicações"
+msgstr "Lançamento inicial"
 
 #: data/launcher.desktop.in:3
 msgid "Display information calculator"
@@ -641,27 +617,24 @@ msgid "DPI;density;monitor;resolution;display;width;height;screen;HiDPI;loDPI;as
 msgstr "DPI;densidade;monitor;resolução;largura;altura;ecrã;HiDPI;loDPI;relação;aspeto;"
 
 #: src/dippi.blp:44
-#, fuzzy
 msgid "About Dippi"
-msgstr "Dippi"
+msgstr "Acerca do Dippi"
 
 #: src/dippi.blp:74
-#, fuzzy
 msgid "Diagonal inches"
-msgstr "Tamanho na diagonal:"
+msgstr "Polegadas na diagonal"
 
 #: src/dippi.blp:86
 msgid "Width (px)"
-msgstr ""
+msgstr "Largura (px)"
 
 #: src/dippi.blp:96
 msgid "Height (px)"
-msgstr ""
+msgstr "Altura (px)"
 
 #: src/dippi.blp:106
-#, fuzzy
 msgid "Type"
-msgstr "Tipo:"
+msgstr "Tipo"
 
 #: src/dippi.blp:121 src/Utils.vala:15
 msgid "Laptop"
@@ -673,11 +646,11 @@ msgstr "Computador de Secretária"
 
 #: src/dippi.blp:141
 msgid "Calculate"
-msgstr ""
+msgstr "Calcular"
 
 #: src/dippi.blp:156
 msgid "Result"
-msgstr ""
+msgstr "Resultado"
 
 #: src/dippi.blp:209
 msgid "Analyze a Display"
@@ -690,68 +663,52 @@ msgid ""
 "\n"
 "For HiDPI, <b>180–300 is ideal for desktops</b> while <b>248–312 is ideal "
 "for laptops</b>."
-msgstr ""
+msgstr "Em LoDPI, um intervalo de DPI de <b>90–150 é ideal para computadores de secretária</b>, enquanto <b>124–156 é ideal para portáteis</b>.\n\nEm HiDPI, <b>180–300 é ideal para computadores de secretária</b>, enquanto <b>248–312 é ideal para portáteis</b>."
 
 #: src/dippi.blp:258
 msgid "Very Low DPI"
 msgstr "DPI Mutio Baixo"
 
 #: src/dippi.blp:271
-#, fuzzy
 msgid ""
 "Text and UI are likely to be too big for typical viewing distances. <b>Avoid "
 "if possible.</b>"
-msgstr ""
-"O texto e a interface do utilizador são capazes de ser grande para a "
-"distância de visão normal. Evite se possível."
+msgstr "O texto e a interface serão provavelmente demasiado grandes para as distâncias de visualização habituais. <b>Evite se possível.</b>"
 
 #: src/dippi.blp:307
 msgid "Fairly Low DPI"
 msgstr "DPI Razoavelmente Baixo"
 
 #: src/dippi.blp:320
-#, fuzzy
 msgid ""
 "Text and UI might be too big for typical viewing distances, but it's "
 "<b>largely up to user preference</b> and physical distance from the display."
-msgstr ""
-"O texto e a interface do utilizador poderão ser demasiado grande para a "
-"distância de visão normal, mas depende principalmente da preferência do "
-"usuário e da distancia física do monitor."
+msgstr "O texto e a interface poderão ser demasiado grandes para as distâncias de visualização habituais, mas <b>depende sobretudo da preferência do utilizador</b> e da distância física ao monitor."
 
 #: src/dippi.blp:356
 msgid "Ideal for LoDPI"
 msgstr "Ideal para LoDPI"
 
 #: src/dippi.blp:369
-#, fuzzy
 msgid ""
 "Not HiDPI, but <b>a nice sweet spot</b>. Text and UI should be legible at "
 "typical viewing distances."
-msgstr ""
-"Não é HiDPI, mas está lá perto. O texto e a interface do utilizador deverão "
-"ser legíveis nas distâncias normais de visualização."
+msgstr "Não é HiDPI, mas é <b>um bom equilíbrio</b>. O texto e a interface deverão ser legíveis nas distâncias de visualização habituais."
 
 #: src/dippi.blp:405 src/dippi.blp:503 src/dippi.blp:552
 msgid "Potentially Problematic"
 msgstr "Potencialmente Problemático"
 
 #: src/dippi.blp:418
-#, fuzzy
 msgid ""
 "Relatively high resolution, but not quite HiDPI. Text and UI <b>may be too "
 "small by default</b>, but forcing HiDPI would make them appear too large. "
 "The experience may be slightly improved by increasing the text size."
-msgstr ""
-"Resolução relativamente alta, mas não é HiDPI. O texto e a interface do "
-"utilizador poderão ser demasiado pequenos por defeito, ao forçar o HiDPI "
-"poderá faze-los parecer maior. A experiência de utilização poderá melhorar "
-"significativamente ao aumentar o tamanho do texto."
+msgstr "Resolução relativamente alta, mas não chega a ser HiDPI. O texto e a interface <b>podem ser demasiado pequenos por predefinição</b>, mas forçar o HiDPI fá-los-ia parecer demasiado grandes. A experiência pode melhorar ligeiramente aumentando o tamanho do texto."
 
 #: src/dippi.blp:454
-#, fuzzy
 msgid "Tweak for HiDPI"
-msgstr "Ideal para HiDPI"
+msgstr "Ajustar para HiDPI"
 
 #: src/dippi.blp:467
 msgid ""
@@ -759,76 +716,54 @@ msgid ""
 "too-small text and UI. However, it <b>may be usable with HiDPI by manually "
 "enabling 2× scaling</b>. Further adjustments can be made by decreasing the "
 "text size."
-msgstr ""
+msgstr "Este monitor pode usar loDPI por predefinição em alguns ambientes de trabalho, o que pode resultar em texto e interface demasiado pequenos. No entanto, <b>pode ser utilizável em HiDPI ativando manualmente a escala 2×</b>. Pode fazer mais ajustes diminuindo o tamanho do texto."
 
 #: src/dippi.blp:516
-#, fuzzy
 msgid ""
 "This display is in a very tricky range and is <b>not likely to work well</b> "
 "with integer scaling out of the box."
-msgstr ""
-"Este monitor está numa escala muito complicada e é provável não funcionar "
-"bem com uma escala de valor inteiro nativo."
+msgstr "Este monitor está num intervalo muito complicado e <b>provavelmente não funcionará bem</b> com escala inteira de origem."
 
 #: src/dippi.blp:565
-#, fuzzy
 msgid ""
 "HiDPI by default, but <b>text and UI may appear too large</b>. Turning off "
 "HiDPI and increasing the text size might help."
-msgstr ""
-"HiDPI por defeito, mas o texto e a interface do utilizador poderão parecer "
-"grandes demais. Desligar o HiDPI e aumentar o tamanho do texto poderá ajudar."
+msgstr "HiDPI por predefinição, mas <b>o texto e a interface podem parecer demasiado grandes</b>. Desligar o HiDPI e aumentar o tamanho do texto pode ajudar."
 
 #: src/dippi.blp:601
 msgid "Ideal for HiDPI"
 msgstr "Ideal para HiDPI"
 
 #: src/dippi.blp:614
-#, fuzzy
 msgid ""
 "Crisp HiDPI text and UI along with a readable size at typical viewing "
 "distances. <b>This is the jackpot.</b>"
-msgstr ""
-"HiDPI, texto e interface do utilizador nítidos, em paralelo com um tamanho "
-"perfeitamente legível em distâncias normais de visualização. Isto é o "
-"jackpot."
+msgstr "Texto e interface HiDPI nítidos, com um tamanho legível nas distâncias de visualização habituais. <b>Isto é o jackpot.</b>"
 
 #: src/dippi.blp:650
 msgid "Fairly High for HiDPI"
 msgstr "DPI Razoavelmente Alto"
 
 #: src/dippi.blp:663
-#, fuzzy
 msgid ""
 "Text and UI are likely to appear <b>too small for typical viewing distances</"
 "b>. Increasing the text size may help."
-msgstr ""
-"O texto e a interface do utilizador irão provavelmente parecer demasiado "
-"pequenos em distâncias normais de visualização. Aumentar o tamanho do texto "
-"deverá ajudar."
+msgstr "O texto e a interface vão provavelmente parecer <b>demasiado pequenos para as distâncias de visualização habituais</b>. Aumentar o tamanho do texto pode ajudar."
 
 #: src/dippi.blp:712
-#, fuzzy
 msgid "Text and UI will appear <b>too small for typical viewing distances</b>."
-msgstr ""
-"O texto e a interface do utilizador irão parecer demasiado pequenos em "
-"distâncias normais de visualização."
+msgstr "O texto e a interface vão parecer <b>demasiado pequenos para as distâncias de visualização habituais</b>."
 
 #: src/dippi.blp:762
 msgid "Share results…"
-msgstr ""
+msgstr "Partilhar resultados…"
 
 #: src/MainWindow.vala:68
-#, fuzzy
 msgid ""
 "Input a few simple details and figure out the aspect ratio, DPI, and other "
 "details of a particular display. Great for deciding which laptop or external "
 "monitor to purchase, and if it would be considered HiDPI."
-msgstr ""
-"Analisa um monitor qualquer. Insira alguns detalhes simples e descubra a "
-"relação de aspeto, DPI e outros detalhes de um monitor em particular. É "
-"ótimo para decidir qual o computador portátil ou monitor a comprar e se é "
-"considerado HiDPI."
+msgstr "Introduza alguns detalhes simples e descubra a proporção, o DPI e outros detalhes de um monitor. Ótimo para decidir que portátil ou monitor externo comprar e se seria considerado HiDPI."
 
 #: src/MainWindow.vala:73
 msgid "translator-credits"
